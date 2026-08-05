@@ -1,0 +1,32 @@
+{
+    "id": "metabolite",
+    "label": "Metabolomic Profile",
+    "primary_key": "sample_id",
+    "type": "block",
+    "attributes": [
+	{
+	    "id": "sample_id",
+	    "label": "Sample ID",
+	    "type": "id",
+	    "required": true
+	},
+	{
+	    "id": "compound",
+	    "label": "Compound",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "panel",
+	    "label": "Panel",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "concentration",
+	    "label": "Concentration",
+	    "type": "float",
+	    "required": true
+	}
+    ]
+}

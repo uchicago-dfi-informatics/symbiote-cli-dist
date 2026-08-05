@@ -1,0 +1,19 @@
+{
+  "name": "symbiote-cli",
+  "version": "1.0.0",
+  "description": "",
+  "bin": {
+    "symbiote": "bin/symbiote"
+  },
+  "type": "commonjs",
+  "license": "ISC",
+  "author": "",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "index.js",
+    "library"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+    "id": "sample",
+    "label": "Sample",
+    "primary_key": "sample_id",
+    "type": "row",
+    "attributes": [
+	{
+	    "id": "sample_id",
+	    "label": "Sample ID",
+	    "type": "id",
+	    "required": true
+	},
+	{
+	    "id": "sample_type",
+	    "label": "Sample Type",
+	    "type": "string",
+	    "required": true
+	}
+    ]
+}

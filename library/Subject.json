@@ -1,0 +1,20 @@
+{
+    "id": "subject",
+    "label": "Subject",
+    "primary_key": "subject_id",
+    "type": "row",
+    "attributes": [
+	{
+	    "id": "subject_id",
+	    "label": "Subject ID",
+	    "type": "id",
+	    "required": true
+	},
+	{
+	    "id": "Race",
+	    "label": "Race",
+	    "type": "string",
+	    "required": false
+	}
+    ]
+}

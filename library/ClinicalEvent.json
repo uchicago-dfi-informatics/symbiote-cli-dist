@@ -1,0 +1,44 @@
+{
+    "id": "event",
+    "label": "Clinical Event",
+    "primary_key": "subject_id",
+    "type": "block",
+    "attributes": [
+	{
+	    "id": "subject_id",
+	    "label": "Subject ID",
+	    "type": "id",
+	    "required": true
+	},
+	{
+	    "id": "event_name",
+	    "label": "Event Name",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "event_type",
+	    "label": "Event Type",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "event_start",
+	    "label": "Event Start",
+	    "type": "int",
+	    "required": true
+	},
+	{
+	    "id": "event_end",
+	    "label": "Event End",
+	    "type": "int",
+	    "required": true
+	},
+	{
+	    "id": "event_value",
+	    "label": "Event Value",
+	    "type": "float",
+	    "required": true
+	}
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "id": "clade",
+    "label": "Shotgun Taxonomic Profile",
+    "primary_key": "sample_id",
+    "type": "block",
+    "attributes": [
+	{
+	    "id": "sample_id",
+	    "label": "Sample ID",
+	    "type": "id",
+	    "required": true
+	},
+	{
+	    "id": "taxonomic_rank",
+	    "label": "Taxonomic Rank",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "kingdom",
+	    "label": "Kingdom",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "phylum",
+	    "label": "Phylum",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "class",
+	    "label": "Class",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "order",
+	    "label": "Order",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "family",
+	    "label": "Family",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "genus",
+	    "label": "Genus",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "species",
+	    "label": "Species",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "relative_abundance",
+	    "label": "Relative Abundance",
+	    "type": "float",
+	    "required": true
+	}
+    ]
+}
