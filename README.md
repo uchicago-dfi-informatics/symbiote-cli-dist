@@ -5,6 +5,8 @@ The official distribution repo for the Symbiote CLI tool. This repo contains the
 ## Installation
 `npm i -g github:uchicago-dfi-informatics/symbiote-cli-dist`
 
+> Node version >= 21 required
+
 The CLI can then be invoked using `$ symbiote --help`
 
 ## Setup
