@@ -1,0 +1,31 @@
+{
+    "id": "gene",
+    "label": "Gene",
+    "primary_key": "sample_id",
+    "type": "row",
+    "attributes": [
+	{
+	    "id": "sample_id",
+	    "type": "id",
+	    "required": true
+	},
+	{
+	    "id": "gene_id",
+	    "label": "Gene ID",
+	    "type": "id",
+	    "required": true
+	},
+	{
+	    "id": "symbol",
+	    "label": "Symbol",
+	    "type": "string",
+	    "required": false
+	},
+	{
+	    "id": "count",
+	    "label": "Count",
+	    "type": "int"
+	}
+    ]
+}
+

@@ -1,0 +1,38 @@
+{
+    "id": "spot",
+    "label": "Spot",
+    "primary_key": "spot_id",
+    "type": "row",
+    "attributes": [
+	{
+	    "id": "sample_id",
+	    "label": "Sample ID",
+	    "type": "id",
+	    "required": true
+	},
+	{
+	    "id": "spot_id",
+	    "label": "Spot ID",
+	    "type": "id",
+	    "required": true
+	},
+	{
+	    "id": "x",
+	    "label": "Pixel X",
+	    "type": "float",
+	    "required": true
+	},
+	{
+	    "id": "y",
+	    "label": "Pixel Y",
+	    "type": "float",
+	    "required": true
+	},
+	{
+	    "id": "image_uri",
+	    "label": "Image URI",
+	    "type": "string",
+	    "required": true
+	}
+    ]
+}
