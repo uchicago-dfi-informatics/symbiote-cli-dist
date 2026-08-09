@@ -9,12 +9,6 @@
 	    "label": "Subject ID",
 	    "type": "id",
 	    "required": true
-	},
-	{
-	    "id": "Race",
-	    "label": "Race",
-	    "type": "string",
-	    "required": false
 	}
     ]
 }

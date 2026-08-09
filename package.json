@@ -1,6 +1,6 @@
 {
   "name": "symbiote",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "",
   "bin": {
     "symbiote": "bin/symbiote"
