@@ -1,0 +1,33 @@
+{
+    "id": "gene_profile",
+    "label": "Gene Profile",
+    "primary_key": "sample_id",
+    "type": "block",
+    "attributes": [
+	{
+	    "id": "sample_id",
+	    "label": "Sample ID",
+	    "type": "id",
+	    "required": true
+	},
+	{
+	    "id": "symbol",
+	    "label": "Gene Name",
+	    "type": "string",
+	    "required": true
+	},
+	{
+	    "id": "barcode",
+	    "label": "Barcode",
+	    "type": "id",
+	    "required": true
+	},
+	{
+	    "id": "count",
+	    "label": "Gene Count",
+	    "type": "int",
+	    "required": true
+	}
+    ]
+}
+
